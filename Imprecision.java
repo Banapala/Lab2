@@ -17,9 +17,9 @@ public class Imprecision
        y=1/x;
        z=x*y;
        
-       System.out.println("The value of x is " + x);
-       System.out.println("The value of y is " + y);
-       System.out.println("The value of z is " + z);
-       System.out.println("The value of 1-z is " + (1-z));
+       System.out.println("The value of x is: " + x);
+       System.out.println("The value of y is: " + y);
+       System.out.println("The value of z (x*y) is: " + z);
+       System.out.println("The value of 1 - z is: " + (1-z));
    }
     }
