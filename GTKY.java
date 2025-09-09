@@ -1,5 +1,7 @@
 
 /**
+ * This is a program that displays varying facts about me
+ * On seperate lines
  * @author Felix Ponomarenko
  * @since 9/7/2025
  * @version v1.0

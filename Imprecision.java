@@ -1,8 +1,9 @@
 /**
- * Write a description of class Imprecision here.
- * @
+ * This is a program to print out values
+ * as a way to verify that I learned this section!
  * @author Felix Ponomarenko
- * @version (a version number or a date)
+ * @since 9/7/2025
+ * @version v1.0
  */
 public class Imprecision
 {
